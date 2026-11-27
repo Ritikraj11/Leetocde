@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Ritikraj11/Leetocde/tree/master/0020-valid-parentheses) |
 | [1927-sum-game](https://github.com/Ritikraj11/Leetocde/tree/master/1927-sum-game) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Ritikraj11/Leetocde/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Ritikraj11/Leetocde/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -251,4 +252,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Ritikraj11/Leetocde/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Ritikraj11/Leetocde/tree/master/0073-set-matrix-zeroes) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Ritikraj11/Leetocde/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Ritikraj11/Leetocde/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Ritikraj11/Leetocde/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
