@@ -1,0 +1,26 @@
+# CEIL the FLOOR
+
+
+nums = [3,4,4,4,8,9,9,10,12,12,14,15]
+target = 8
+
+n = len(nums)
+f = -1
+c = -1
+low = 0
+high = n-1
+
+while low<=high:
+  mid = low + (high - low)//2
+  if nums[mid] == target:
+    c = nums[mid]
+    f = nums[mid]
+    break
+  elif nums[mid] > target:
+    c = nums[mid]
+    high = mid - 1
+  else:
+    f = nums[mid]
+    low = mid + 1
+
+print [f, c]
