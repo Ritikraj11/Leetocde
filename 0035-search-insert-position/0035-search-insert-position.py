@@ -4,7 +4,7 @@ class Solution:
         low = 0
         high = n - 1
         lb = n
-
+    # Uses lower bound concept implemented with binary search
         while low <= high:
             mid = low + (high - low) // 2
             if nums[mid] >= target:
